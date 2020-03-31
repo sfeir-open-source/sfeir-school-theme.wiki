@@ -3,7 +3,7 @@
 # Pages
 
 * [How to use it? V1](./How-to-use-it-V1)
-* How to use it? V2
+* [How to use it? V2](./How-to-use-it-V2)
 
 * [Migration Guide: V1->V2](./Migration-guide:-V1--V2)
 
