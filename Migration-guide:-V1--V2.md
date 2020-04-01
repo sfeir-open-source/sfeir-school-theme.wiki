@@ -26,10 +26,10 @@ to replace by
 to complete with 
 
 ### CTO front
-<!-- .element: classs="icon-rule icon-first" -->
+<!-- .element: class="icon-rule icon-first" -->
 
 ### @jefbinomed
-<!-- .element: classs="icon-twitter icon-second" -->
+<!-- .element: class="icon-twitter icon-second" -->
 ```
 refer you to the guide of V2 to know how to use icon
 
