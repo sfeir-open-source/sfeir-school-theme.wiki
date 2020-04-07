@@ -120,7 +120,7 @@ export function usedSlides() {
 }
 ```
 
-## Modifiactions in index.html
+## Modifications in index.html
 
 Every external dependency should reference a lib in web_modules. So here is how the imports in your `<head>` tag should look like : 
 
@@ -148,3 +148,11 @@ Clean the `<div class="slides">` tag by removing all the sections, they would be
 Don't forget to change the path of reveal.js 
 
 ## Rename xxx.scss by slide.scss
+
+## Install node modules
+
+Update your node_modules with `npm i`. This will create a web_modules directory that you will have to commit.
+
+## Clean unused directories
+
+You can remove directories likes `libs`, `sfeir-theme` because everything is now pointing on web_modules directory.
