@@ -59,7 +59,7 @@ Here are the addition, modifications you have to report in your package.json :
     ...
     "lit-html":"^1.2.1",
     "reveal.js":"^3.9.2",
-    "sfeir-school-theme":"^2.0.1"
+    "sfeir-school-theme":"^2.1.0"
   },
   "devDependencies":{
     ...
