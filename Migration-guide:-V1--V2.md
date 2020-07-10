@@ -52,7 +52,9 @@ Here are the addition, modifications you have to report in your package.json :
     "sass": "node-sass ./scss/slides.scss -o ./css/ --source-map=true --watch=\"scss\" --recursive=\"scss\"",
     "sass-once": "node-sass ./scss/slides.scss -o ./css/ --source-map=true ",
     ...
-    "prepare":"snowpack"
+    "copy-highlight": "cpx \"node_modules/highlight.js/styles/**/*\" \"web_modules/highlight.js/styles\" ",
+    "copy-reveal": "cpx \"node_modules/reveal.js/**/*\" \"web_modules/reveal.js\" ",
+    "prepare": "parallelshell \"npm run copy-reveal\"  \"npm run copy-highlight\" \"snowpack\""
   },
   ...
   "dependencies":{
@@ -70,14 +72,12 @@ Here are the addition, modifications you have to report in your package.json :
   "snowpack": {
     "webDependencies": [
       "sfeir-school-theme/dist/**/*",
-      "lit-html",
-      "reveal.js/**/^(?!LICENSE)(.*)",
-      "highlight.js/style/**/*"
+      "lit-html"
     ]
   }
 ```
 
-## Migration to slide.js
+## Migration to slides.js
 
 Before in your index.html, you reference each markdown like this
 
@@ -119,6 +119,7 @@ export function usedSlides() {
   return formation();
 }
 ```
+Copy the directory `docs/scripts/dont-touch` from the GitHub repository `sfeir-school-template` and paste it into your `docs/scripts` directory.
 
 ## Modifications in index.html
 
@@ -147,7 +148,7 @@ Clean the `<div class="slides">` tag by removing all the sections, they would be
 
 Don't forget to change the path of reveal.js 
 
-## Rename xxx.scss by slide.scss
+## Rename xxx.scss by slides.scss
 
 ## Install node modules
 
