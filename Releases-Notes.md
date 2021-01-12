@@ -1,3 +1,25 @@
+## 2.2.0 :
+
+### features:
+
+* The inline code have now background for better reading
+* You can now add a "credits" meta data to fix a credit at the bottom of the page
+
+### bug fix: 
+
+* Change the configuration of two column layout to introduce a space
+* Minor visual fix with headers 
+
+### Security fix:
+
+* Update hightlight.js to version `10.4.1`
+
+## 2.1.1: 
+
+### bug fix:
+
+* Fix load problem of the theme. Now the theme loads correctly each times
+
 ## 2.1.0: 
 
 ### features:
