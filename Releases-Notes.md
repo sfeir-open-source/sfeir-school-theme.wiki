@@ -10,6 +10,7 @@ Please consult the [migration guide](https://github.com/sfeir-open-source/sfeir-
 * Remove Sfeir-school presentation slide (useless)
 * Remove underline transition slides (not available anymore in new theme because underline is everywhere)
 * Remove bg-pink transition screen (pink isn't used in new theme)
+* Remove color alternatives for speaker slides (not available anymore in new theme)
 
 ### features:
 
