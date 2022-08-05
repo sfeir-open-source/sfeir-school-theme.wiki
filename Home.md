@@ -7,4 +7,5 @@
 * [How to use it? V3](./How-to-use-it-V3)
 
 * [Migration Guide: V1->V2](./Migration-guide:-V1--V2)
+* [Migration Guide: V2->V3](./Migration-guide:-V2--V3)
 
