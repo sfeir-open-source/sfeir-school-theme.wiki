@@ -1,3 +1,37 @@
+## 3.0.0 :
+
+Migration to new graphical theme of sfeir presentations
+
+Please consult the [migration guide](https://github.com/sfeir-open-source/sfeir-school-theme/wiki/Migration-guide:-V2--V3) to see the breaking changes and evolutions to do
+
+### breaking changes:
+
+* Remove V2 dedicates backgrounds : school-presentation / sfeir-bg-axololt / transition-bg-grey-1 to 7
+* Remove Sfeir-school presentation slide (useless)
+* Remove underline transition slides (not available anymore in new theme because underline is everywhere)
+* Remove bg-pink transition screen (pink isn't used in new theme)
+
+### features:
+
+* Deprecate the previous mechanism of two-column-layout. Will be remove for a 3.1.x version
+* Add a new mechanism for two-column layout simplier.
+* Add a mode in html to define if the theme should be at sfeir school colors or sfeir institute colors
+* Add a management of feather icons 
+* Add support of code progress highliting from markdown
+* Add a new background slide with blur area (use to show pause messages)
+
+
+### bug fix: 
+
+* Fix export to pdf. You can now export your slide to pdf version
+
+### Security fix:
+
+* Update node-sass to sass 1.51.0
+* Update reveal.js to 4.3.0
+
+
+
 ## 2.2.0 :
 
 ### features:
