@@ -1,0 +1,1 @@
+Please consult [README](https://github.com/sfeir-open-source/sfeir-school-theme) because everything is explain there.
