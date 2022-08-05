@@ -6,7 +6,7 @@ Please consult the [migration guide](https://github.com/sfeir-open-source/sfeir-
 
 ### breaking changes:
 
-* Remove V2 dedicates backgrounds : school-presentation / sfeir-bg-axololt / transition-bg-grey-1 to 7
+* Remove V2 dedicates backgrounds : school-presentation / transition-bg-grey-1 to 7
 * Remove Sfeir-school presentation slide (useless)
 * Remove underline transition slides (not available anymore in new theme because underline is everywhere)
 * Remove bg-pink transition screen (pink isn't used in new theme)
