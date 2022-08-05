@@ -6,6 +6,7 @@ Please consult the [migration guide](https://github.com/sfeir-open-source/sfeir-
 
 ### breaking changes:
 
+* Compatible with node 16, You don't have to use node 10 anymore.
 * Remove V2 dedicates backgrounds : school-presentation / transition-bg-grey-1 to 7
 * Remove Sfeir-school presentation slide (useless)
 * Remove underline transition slides (not available anymore in new theme because underline is everywhere)
