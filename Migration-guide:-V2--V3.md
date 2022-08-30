@@ -35,7 +35,7 @@ Replace it by
 
 <br>
 
-![feather](wifi)<!-- .element: style="--icon-size:300px; --icon-color:var(--light-grey);" -->
+![sfeir-icons](wifi)<!-- .element: style="--icon-size:300px; --icon-color:var(--light-grey);" -->
 
 <br>
 
@@ -43,9 +43,9 @@ Credentials
 <!-- .element: class="center" -->
 <br>
 
-![feather big](user)<!-- .element: style="--icon-color:var(--light-grey);" --> SSID
+![sfeir-icons big](user)<!-- .element: style="--icon-color:var(--light-grey);" --> SSID
 
-![feather big](lock)<!-- .element: style="--icon-color:var(--light-grey);" --> PWD
+![sfeir-icons big](lock)<!-- .element: style="--icon-color:var(--light-grey);" --> PWD
 
 ```
 
@@ -126,106 +126,99 @@ Here are the addition, modification you have to report in your package.json
 ```json
 {
   "scripts": {
-    "sass": "sass src/scss/sfeir-school-theme.scss:demo/dist/css/sfeir-school-theme.css --source-map --watch",
-    "sass-once": "sass src/scss/sfeir-school-theme.scss:demo/dist/css/sfeir-school-theme.css --source-map",
-    ...
-    "copy-feather": "cpx \"node_modules/feather-icons/**/*\" \"web_modules/feather-icons\" ",
-    "prepare": "parallelshell \"npm run copy-reveal\"  \"npm run copy-highlight\" \"npm run copy-feather\" \"snowpack\""
+    "sass": "sass ./scss/slides.scss:./css/slides.css --source-map --watch",
+    "sass-once": "sass ./scss/slides.scss:./css/slides.css --source-map",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "serve": "live-server --port=4242 --open=\"./index.html\" --watch=\"markdown,scripts/\"",
+    "start": "parallelshell \"npm run serve\" \"npm run sass\"",
+    "prepare": "node ./scripts/dont-touch/prepare-script.js"
   },
-  ...
-  "dependencies":{
-    ...
-    "feather-icons": "^4.29.0",
-    "highlight.js": "^10.4.1",
-    "lit-html":"^2.2.7",
-    "reveal.js":"^4.3.0",
-    "sfeir-school-theme":"^3.0.0"
+  "dependencies": {
+    "sfeir-school-theme": "^3.0.0-rc"
   },
-  "devDependencies":{
-    ...
+  "devDependencies": {
+    "chokidar-cli": "^3.0.0",
+    "live-server": "^1.2.1",
     "sass": "^1.51.0",
-    ...
-    "snowpack":"^1.6.0"
-  }...
+    "parallelshell": "3.0.1",
+    "shelljs": "^0.8.5"
+  }
+}
 ```
+
+You can remove snowpack from package.json. This part is not useful anymore.
+
 
 ## Modifications in index.html
 
-### Addition of feather library
+### Simplify index.html
 
 ```html
-<html>
 <head>
- <script src="./web_modules/feather-icons/dist/feather.min.js"></script>
+  <meta charset="utf-8" />
+
+  <title>SFEIR School - XXX</title>
+
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+
+  <!-- ----------------------------------------------------
+	    ---------------- PREZ STYLES  ---------------------------
+	    ------------------------------------------------------ -->
+
+  <script type="module" src="./scripts/slides.js"></script>
+  <link rel="stylesheet" type="text/css" href="./web_modules/sfeir-theme/sfeir-theme.css" id="theme" />
+  <link rel="stylesheet" type="text/css" href="./css/slides.css" id="theme-custo" />
 </head>
+
+<body>
+  <div class="reveal">
+    <!-- Any section element inside of this container is displayed as a slide -->
+    <div class="slides" data-type-show="prez">
+    </div>
+  </div>
+
+</body>
 </html>
 ```
 
-### Update link to RevealJS V4
+## Update scripts directory
 
-The last version of RevealJs should be initialized in a different way. As every school is no configure by a reveal-config.js script, you will have to update it and change the way it is import in html
+### Update `scripts/slide.js`
 
-**index.html**
-```html
-<html>
-  <body>
-	<div class="reveal">
-		<!-- Any section element inside of this container is displayed as a slide -->
-		<div class="slides" data-type-show="prez">
-		</div>
-	</div>
-	<script type="module" src="./scripts/dont-touch/reveal-config.js"></script>
-  </body>
-</html>
-```
-
-**reveal-config.js**
+RevealJS is not anymore the entry point for theme. Now, it's all around SfeirTheme. So we have to update `slide.js` to import the Init method of sfeir theme
 
 ```javascript
-import { renderSlides } from './import-slides.js';
-import { usedSlides } from '../slides.js';
-import Reveal from '../../web_modules/reveal.js/dist/reveal.esm.js';
-import RevealMarkdown from '../../web_modules/reveal.js/plugin/markdown/markdown.esm.js';
-import RevealZoom from '../../web_modules/reveal.js/plugin/zoom/zoom.esm.js';
-import RevealNotes from '../../web_modules/reveal.js/plugin/notes/notes.esm.js';
-import RevealHighLight from '../../web_modules/reveal.js/plugin/highlight/highlight.esm.js';
-import RevealSfeirTheme from '../../web_modules/dist/js/sfeir-theme.js'
+import { SfeirThemeInitializer } from '../web_modules/sfeir-theme/sfeir-theme.mjs';
 
-(() => {
-  const importSlideElement = document.querySelector('.slides');
-  renderSlides(importSlideElement, usedSlides());
-
-  setTimeout(() =>
-
-  Reveal.initialize({
-    controls: true,
-    progress: true,
-    history: true,
-    center: false,
-    width: 1929,
-    height: 1080,
-    pdfMaxPagesPerSlide: 1,
-    markdown: {
-      smartypants: true
-    },
-    plugins: [
-      // Optional libraries used to extend on reveal.js
-      RevealMarkdown, RevealSfeirTheme, RevealZoom, RevealNotes, RevealHighLight,
-    ]
-  }).then(() => {
-    Reveal.configure({
-      theme: Reveal.getQueryHash().theme, // available themes are in /css/theme
-      transition: Reveal.getQueryHash().transition || 'none', // default/cube/page/concave/zoom/linear/fade/none
-    })
-  })
-
-
-    
-  );
-})();
-
+...
+// and 
+/*
+export function usedSlides() {
+  return formation();
+}
+*/
+// Is to replace by 
+SfeirThemeInitializer.init(formation);
 ```
 
+### Remove scripts
+
+You can now delete files : 
+* `scripts/dont-touch/import-slides.js`
+* `scripts/dont-touch/reveal-config.js`
+
+### Add a new mandatory script `scripts/dont-touch/prepare-script.js`
+
+```javascript
+const shelljs = require('shelljs');
+
+shelljs.rm('-rf', './web_modules');
+shelljs.mkdir('-p', './web_modules/sfeir-theme');
+shelljs.cp('-rf', './node_modules/sfeir-school-theme/*', './web_modules/sfeir-theme');
+```
 
 ## Install node module
 
