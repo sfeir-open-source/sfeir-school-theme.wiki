@@ -169,7 +169,7 @@ You can remove snowpack from package.json. This part is not useful anymore.
 	    ------------------------------------------------------ -->
 
   <script type="module" src="./scripts/slides.js"></script>
-  <link rel="stylesheet" type="text/css" href="./web_modules/sfeir-theme/sfeir-theme.css" id="theme" />
+  <link rel="stylesheet" type="text/css" href="./web_modules/sfeir-school-theme/sfeir-school-theme.css" id="theme" />
   <link rel="stylesheet" type="text/css" href="./css/slides.css" id="theme-custo" />
 </head>
 
@@ -191,7 +191,7 @@ You can remove snowpack from package.json. This part is not useful anymore.
 RevealJS is not anymore the entry point for theme. Now, it's all around SfeirTheme. So we have to update `slide.js` to import the Init method of sfeir theme
 
 ```javascript
-import { SfeirThemeInitializer } from '../web_modules/sfeir-theme/sfeir-theme.mjs';
+import { SfeirThemeInitializer } from '../web_modules/sfeir-school-theme/sfeir-school-theme.mjs';
 
 ...
 // and 
@@ -216,8 +216,8 @@ You can now delete files :
 const shelljs = require('shelljs');
 
 shelljs.rm('-rf', './web_modules');
-shelljs.mkdir('-p', './web_modules/sfeir-theme');
-shelljs.cp('-rf', './node_modules/sfeir-school-theme/*', './web_modules/sfeir-theme');
+shelljs.mkdir('-p', './web_modules/sfeir-school-theme');
+shelljs.cp('-rf', './node_modules/sfeir-school-theme/*', './web_modules/sfeir-school-theme');
 ```
 
 ## Install node module
