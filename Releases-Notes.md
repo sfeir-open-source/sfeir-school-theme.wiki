@@ -22,6 +22,7 @@ Please consult the [migration guide](https://github.com/sfeir-open-source/sfeir-
 * Add a management of feather icons 
 * Add support of code progress highliting from markdown
 * Add a new background slide with blur area (use to show pause messages)
+* Add a new feature to add mask on transition with image background
 
 
 ### bug fix: 
