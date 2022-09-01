@@ -117,6 +117,26 @@ to replace by (warning, don't clean icon-role, it is use to identify the rule of
 <!-- .element: class="icon-third" -->
 ```
 
+# Advices
+
+## Quotes Slides
+
+You have a new kind of quotes slides with `<!-- .slide: class="quote-slide" -->`
+
+## Exercices slides
+
+If you where using "exercice" as h2 in exercice slides, prefer the word "Lab" now
+
+## Transition slides with image
+
+In this new theme, by defaut, no filter is set on the image, so you have to precise with the class "mask" when you want to add a kind of layer between the image and your text.
+
+## Change Node env for your school
+
+1. Update .nvmrc to version 16
+1. Update docker-compose.yaml to node version 16.18
+
+
 # Things to do to match the Template with V3 
 
 ## Modifications in package.json
