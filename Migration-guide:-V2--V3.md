@@ -134,7 +134,7 @@ In this new theme, by defaut, no filter is set on the image, so you have to prec
 ## Change Node env for your school
 
 1. Update .nvmrc to version 16
-1. Update docker-compose.yaml to node version 16.18
+1. Update docker-compose.yaml to node version 16.17
 
 
 # Things to do to match the Template with V3 
