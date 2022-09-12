@@ -101,13 +101,13 @@ You could do nothing because meta data will not be render or you can clean your 
 <!-- .element: class="icon-mail icon-third" -->
 ```
 
-to replace by (warning, don't clean icon-role, it is use to identify the rule of speaker)
+to replace by (warning, don't clean icon-rule, it is use to identify the rule of speaker)
 
 ```md
 <h2>Jean-François<span> Garreau</span></h2>
 
 ### CTO front
-<!-- .element: class="icon-role icon-first" -->
+<!-- .element: class="icon-rule icon-first" -->
 
 ### @jefbinomed
 <!-- .element: class="icon-second" -->
