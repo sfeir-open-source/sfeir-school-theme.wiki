@@ -173,8 +173,12 @@ You can remove snowpack from package.json. This part is not useful anymore.
 
 ### Simplify index.html
 
+**Don't forget the `<!DOCTYPE html>`** it will cause rendering problems else
+
 ```html
-<head>
+<!DOCTYPE html>
+<html>
+ <head>
   <meta charset="utf-8" />
 
   <title>SFEIR School - XXX</title>
