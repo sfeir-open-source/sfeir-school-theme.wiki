@@ -119,6 +119,41 @@ to replace by (warning, don't clean icon-rule, it is use to identify the rule of
 
 # Advices
 
+## Two Column Layouts
+
+The old version of two column layout is now deprecated and will be removed in version 3.1.0. So the migration is very easy to do : 
+
+```md
+<!-- .slide: class="two-column-layout"-->
+
+# A Title
+
+##--##
+
+content left
+
+##--##
+
+content right
+
+```
+
+Is to migrate this way : 
+
+```md
+<!-- .slide: class="two-column" -->
+
+## A title
+
+content left
+
+##--##
+
+content right
+```
+
+there is no need to have a "global" title. Now simply choose the content you want on the slide you want. Please have a look at the documentation to see the new features offer with the two-column system
+
 ## Quotes Slides
 
 You have a new kind of quotes slides with `<!-- .slide: class="quote-slide" -->`
