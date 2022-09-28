@@ -1,4 +1,47 @@
-## 3.0.0 :
+## 3.0.0-rc-4:
+
+### Features:
+
+* Add conf mode 
+
+
+## 3.0.0-rc-3:
+
+### Features: 
+
+* config: add prettierrc
+
+### Fixs:
+
+* fix code hilight that doesn't work for black theme
+* config: export RevealJS to reuse it
+
+## 3.0.0-rc-2:
+
+### Features:
+
+* add max-height support
+* add link color
+* styles: add credits for quote-slides
+
+### Fixs: 
+
+* fix vulnerabilities
+* config: add sourcemap for js bundle
+
+## 3.0.0-rc-1:
+
+### Features:
+
+* add mask for slides with background images
+* add logo in footer
+
+### Fixs:
+
+* refactor dist directory and name of lib
+* fix severals graphicals issues linked to original institute theme
+
+## 3.0.0:
 
 Migration to new graphical theme of sfeir presentations
 
