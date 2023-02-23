@@ -189,7 +189,7 @@ Here are the addition, modification you have to report in your package.json
     "prepare": "node ./scripts/dont-touch/prepare-script.js"
   },
   "dependencies": {
-    "sfeir-school-theme": "^3.0.0-rc-2"
+    "sfeir-school-theme": "^3.0.0"
   },
   "devDependencies": {
     "chokidar-cli": "^3.0.0",
