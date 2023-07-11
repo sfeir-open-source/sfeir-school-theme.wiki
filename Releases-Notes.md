@@ -1,3 +1,16 @@
+## 3.1.0: 
+
+### Features: 
+
+* Add Green Blur Screen
+* Add pdf configuration (notes availables / fragment in one shot)
+* Add I18N mechanism
+* Add URL configuration for : Theme / Type / I18N / Print configuration
+
+### Fix: 
+
+* Fix documentation for code
+
 ## 3.0.0-rc-4:
 
 ### Features:
