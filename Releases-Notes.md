@@ -11,6 +11,11 @@
 
 * Fix documentation for code
 
+### Security fix:
+
+* Update reveal.js to 4.5.0
+* Update highlight.js to 11.7.0
+
 ## 3.0.0-rc-4:
 
 ### Features:
