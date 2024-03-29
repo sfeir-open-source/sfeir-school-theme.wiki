@@ -2,8 +2,8 @@
 
 ### Features:
 
-* Add multiples configurations for `data-type-show` (#106)
-* Add Admonition block syntax (#74)
+* Add multiples configurations for `data-type-show` ([#106](https://github.com/sfeir-open-source/sfeir-school-theme/issues/106))
+* Add Admonition block syntax ([#74](https://github.com/sfeir-open-source/sfeir-school-theme/issues/74))
 
 ### Fix: 
 
