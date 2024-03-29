@@ -1,3 +1,14 @@
+## 3.2.0 (WIP):
+
+### Features:
+
+* Add multiples configurations for `data-type-show` (#106)
+* Add Admonition block syntax (#74)
+
+### Fix: 
+
+### Security fix:
+
 ## 3.1.0: 
 
 ### Features: 
