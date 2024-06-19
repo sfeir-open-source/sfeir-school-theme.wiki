@@ -1,13 +1,23 @@
-## 3.2.0 (WIP):
+## 3.2.0:
 
 ### Features:
 
 * Add multiples configurations for `data-type-show` ([#106](https://github.com/sfeir-open-source/sfeir-school-theme/issues/106))
 * Add Admonition block syntax ([#74](https://github.com/sfeir-open-source/sfeir-school-theme/issues/74))
+* Add Slide Selector ([#105](https://github.com/sfeir-open-source/sfeir-school-theme/issues/105))
+* Add Configuration UI ([#116](https://github.com/sfeir-open-source/sfeir-school-theme/issues/116))
+* Add Copy/Paste mechanism to code blocks ([#92](https://github.com/sfeir-open-source/sfeir-school-theme/issues/92))
 
 ### Fix: 
 
 ### Security fix:
+
+* Update reveal.js to 5.1.0
+* Update highlight.js to 11.9.0
+* Update sass to 1.77.6
+* Update vite to 5.3.1
+* Update feather-icons to 4.29.2
+* Update lit to 3.1.4
 
 ## 3.1.0: 
 
