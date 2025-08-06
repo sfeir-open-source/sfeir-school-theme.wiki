@@ -1,5 +1,16 @@
 ## 4.0.0:
 
+### breaking changes:
+
+See the guide of migration [V3->V4](https://github.com/sfeir-open-source/sfeir-school-theme/wiki/Migration-guide:-V3-V4)
+
+* Compatible with node 20, You don't have to use node 16 anymore.
+* Class for images : Due to support for accessibilty, the previous syntax that let you specify classes in the alt field of image is now forbidden.
+* End of two-column and two-column-layout: A new syntax is introduce to replace it
+* Rework for speaker slides: You have to migrate to a new syntax
+* Icon syntax change: You have to migrate to a new syntax
+* Change in data-theme, ... attributes: You have to migrate to a new syntax
+
 ### Features:
 * Internal rework that now use [Talk Control RevealJS extensions](https://github.com/TalkControl/talk-control-revealjs-extensions) as core engine. This introduce all those new features: 
   * Multiple columns syntax instead of two column mechanism (new syntax)
