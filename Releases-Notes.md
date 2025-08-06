@@ -1,3 +1,23 @@
+## 4.0.0:
+
+### Features:
+* Internal rework that now use [Talk Control RevealJS extensions](https://github.com/TalkControl/talk-control-revealjs-extensions) as core engine. This introduce all those new features: 
+  * Multiple columns syntax instead of two column mechanism (new syntax)
+  * Rework of the UI selector by adding revealJS shortcuts
+  * Code slide could all be set in medium size (default) or big size using custom properties
+  * Add of new font icons librairies, addition of fontAwesome and Material Symbols. Also let the way to add your own font icon library
+  * Add a new syntax for Admonitions
+  * A new syntax for setting classes directly on images (if not using `element` html comment)
+  * Add a new QRCode syntax
+  * Add better management for "credits" notes
+  * Rework speaker slide to let up to 6 badges and 4 sub informations
+  * Add a new background image syntax that let you specify a background without using `slide` html comment
+
+### Fix:
+
+* Fix some accessibilty issue by using now a code font a11y compatible and reworking the way we put image style
+
+
 ## 3.2.0:
 
 ### Features:
