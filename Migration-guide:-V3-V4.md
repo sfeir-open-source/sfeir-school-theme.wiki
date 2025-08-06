@@ -233,6 +233,12 @@ To replace by:
 ![](github 'tc-icons feather')<!-- .element: style="--tc-icon-size:96px; --tc-icon-color:orange;" --> custom icon and custom color
 ```
 
+## Change in data-theme, ... attributes
+
+* `data-theme-slide` in html become `data-theme` and `theme` in url become `data-theme`
+* `data-type-show` in html become `data-type` abd `type` in url become `data-type`
+* `lang` in url become `data-lang`
+
 ## Change Node env for your school
 
 1. Update .nvmrc to version 20
