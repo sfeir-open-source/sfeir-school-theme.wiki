@@ -4,6 +4,20 @@ This guide will help you to migrate your theme V3 to V4.
 
 V4 Introduce lot of breaking changes!
 
+## Class for images!
+
+Due to support for accessibilty, the previous syntax that let you specify classes in the alt field of image is now forbidden. You will have to use what is define in Markdown.
+
+```md
+![h-400 w-200](./assets/images/GDG.png)
+```
+
+Have to be replace by:
+
+```md
+![](./assets/images/GDG.png 'h400 w-200')
+```
+
 ## End of two-column and two-column-layout
 
 Previously, the two-column layout was done by playing verticals slides syntax. Now a new syntax is introduce and let you have "multiples columns". To do the migration pay attention to thoses elements:
