@@ -4,6 +4,54 @@ This guide will help you to migrate your theme V3 to V4.
 
 V4 Introduce lot of breaking changes!
 
+## Path change
+
+Due to a new build, you have to now import sfeir-school-theme from dist directory and not directly from sfeir-school-theme directory
+
+### Index.html
+
+```css
+<!doctype html>
+<html lang="en">
+    <head>
+    ...
+        <link
+            rel="stylesheet"
+            type="text/css"
+            href="./web_modules/sfeir-school-theme/sfeir-school-theme.css"
+            id="theme" />
+    </head>
+...
+```
+to replace by 
+
+```css
+<!doctype html>
+<html lang="en">
+    <head>
+    ...
+        <link
+            rel="stylesheet"
+            type="text/css"
+            href="./web_modules/sfeir-school-theme/dist/sfeir-school-theme.css"
+            id="theme" />
+    </head>
+...
+```
+
+### slides.js
+
+```js
+import { SfeirThemeInitializer } from '../web_modules/sfeir-school-theme/sfeir-school-theme.mjs';
+```
+
+to replace by
+
+```js
+import { SfeirThemeInitializer } from '../web_modules/sfeir-school-theme/dist/sfeir-school-theme.mjs';
+```
+
+
 ## Class for images!
 
 Due to support for accessibilty, the previous syntax that let you specify classes in the alt field of image is now forbidden. You will have to use what is define in Markdown.
