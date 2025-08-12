@@ -316,7 +316,7 @@ To helps you with this, a migration tools exists in the last release to do the m
 
 1. Install the last version of the theme (4.X.X)
 1. run `npx sfeir-school-theme-migrate` -> This will modify all the elements specified above
-1. run (optionnal) `npx sfeir-school-theme-cleanupt` -> This will clean a litle bit you markdown with removing previous classes unused
+1. run (optionnal) `npx sfeir-school-theme-cleanup` -> This will clean a litle bit you markdown with removing previous classes unused
 
 ## Install node module
 
