@@ -310,6 +310,14 @@ To replace by:
 
 Just update `sfeir-school-theme` to 4.X.X version
 
+## Migration Script
+
+To helps you with this, a migration tools exists in the last release to do the main expected tasks here. This script is not perfect so please be careful when you run it, take times to review all the problems and fix thems manually. To launch the migration script
+
+1. Install the last version of the theme (4.X.X)
+1. run `npx sfeir-school-theme-migrate` -> This will modify all the elements specified above
+1. run (optionnal) `npx sfeir-school-theme-cleanupt` -> This will clean a litle bit you markdown with removing previous classes unused
+
 ## Install node module
 
 As the new version of node supported is 20, you will have to update your node_modules with `npm i`.
